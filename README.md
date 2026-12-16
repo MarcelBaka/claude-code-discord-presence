@@ -7,6 +7,8 @@
 ![Linux: experimental](https://img.shields.io/badge/Linux-experimental-orange.svg)
 ![Dependencies: 0](https://img.shields.io/badge/dependencies-0-brightgreen.svg)
 
+> **Newer version:** [AI Presence](https://github.com/MarcelBaka/ai-presence) is the newer, more capable successor to this project. It combines Claude Code, Codex and Antigravity in one Discord presence. For a new installation, start there.
+
 Show what you are building with **Claude Code** on your Discord profile – the project, whether
 Claude is working or waiting for you, the real number of tokens used, an estimated cost, the model
 and a live timer.
